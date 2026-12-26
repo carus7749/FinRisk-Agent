@@ -1,8 +1,16 @@
 # FinRisk Agent
 
-A local financial review workbench built with FastAPI, LangGraph, LightGBM and SQLite. It demonstrates tool routing, evidence checks and human approval. The interface is in Chinese. The code, setup guide and evaluation notes are in English.
+A local financial review workbench built with FastAPI, LangGraph, LightGBM and SQLite. It demonstrates tool routing, evidence checks and human approval. Switch between English and Chinese in the header. Live liquidity reviews retain the original Chinese model draft alongside the English summary.
 
 **Try it without a key.** Open the quarterly analysis for A001, compare Q1 and Q2, then approve or reject the draft. Move the dashboard slider from 10% to 20% to see how the number of historical bankruptcy cases captured changes from 171 to 195. These two views use separate datasets.
+
+## Product tour
+
+![Quarterly review of synthetic company A001 with a pending approval](docs/liquidity.png)
+
+| [Bankruptcy scoring](docs/scoring.png) | [Model performance](docs/dashboard.png) | [Filing lookup](docs/filings.png) |
+| --- | --- | --- |
+| ![SHAP contributions](docs/scoring.png) | ![Review budget and recall](docs/dashboard.png) | ![Microsoft FY2025 statement sources](docs/filings.png) |
 
 ## Workflow
 
@@ -34,7 +42,7 @@ python -m unittest -v
 python -m uvicorn web:app --host 127.0.0.1 --port 8765
 ```
 
-Open [the workbench](http://127.0.0.1:8765/) or [API docs](http://127.0.0.1:8765/docs). The basic demo includes simulated liquidity, a precomputed dashboard and selected filing tables. Tests requiring downloaded artifacts skip until prepared.
+Open [English](http://127.0.0.1:8765/en), [中文](http://127.0.0.1:8765/) or [API docs](http://127.0.0.1:8765/docs). The basic demo includes simulated liquidity, a precomputed dashboard and selected filing tables. Tests requiring downloaded artifacts skip until prepared.
 
 ### Optional data and models
 

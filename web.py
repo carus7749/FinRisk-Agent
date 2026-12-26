@@ -7,7 +7,8 @@ from typing import Literal
 from uuid import uuid4
 import httpx
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, PlainTextResponse
+from language import english_page, english_draft
+from fastapi.responses import HTMLResponse, FileResponse, PlainTextResponse
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from pydantic import BaseModel, Field
 from portfolio import workflow, Command, previous
@@ -44,13 +45,18 @@ def index():
     return FileResponse(Path(__file__).with_name("index.html"))
 
 
+@app.get("/en",response_class=HTMLResponse)
+def english():
+    return english_page()
+
+
 @app.get("/config")
 def config():
     return {"online":bool(os.getenv("GROQ_API_KEY"))}
 
 
 @app.post("/analysis")
-def analyze(q: Input):
+def analyze(q: Input, lang: str="zh"):
     key = None
     if q.mode == "live":
         key = os.getenv("GROQ_API_KEY")
@@ -79,11 +85,17 @@ def analyze(q: Input):
     if "memo" in local:
         m = local["memo"]
         prior = call_tool(dict(company=m["company"],period=previous(m["period"]))).get("memo")
+    draft = state["draft"]
+    if lang=="en":
+        english_text = english_draft(local,prior)
+        if q.mode=="live" and "memo" in local:
+            english_text += "\n\nOriginal model draft (Chinese)\n"+draft
+        draft = english_text
     with lock:
-        pending[token] = (monotonic(),graph,cfg)
+        pending[token] = (monotonic(),graph,cfg,draft)
         while len(pending)>32:
             pending.pop(next(iter(pending)))
-    return dict(id=token,draft=state["draft"],local=local,prior=prior)
+    return dict(id=token,draft=draft,local=local,prior=prior)
 
 
 @app.post("/review/{token}")
@@ -92,9 +104,9 @@ def review(token:str, q:Review):
         item = pending.pop(token,None)
     if not item or monotonic()-item[0]>1800:
         raise HTTPException(409,"记录已处理或过期，请重新分析")
-    _,graph,cfg = item
+    _,graph,cfg,draft = item
     end = graph.invoke(Command(resume=q.decision),cfg)
-    return {"decision":end["decision"],"report":end.get("report")}
+    return {"decision":end["decision"],"report":draft if "report" in end else None}
 
 
 class FilingQuery(BaseModel):
@@ -113,13 +125,13 @@ class SearchQuery(FilingQuery):
 
 
 @app.post("/research")
-def research(query:SearchQuery):
+def research(query:SearchQuery,lang:str="zh"):
     from retrieval import grounded
     key = os.getenv("GROQ_API_KEY") if query.generate else None
     if query.generate and not key:
         raise HTTPException(400,"未配置 Groq 密钥")
     try:
-        return grounded(query.question,key,mode=query.mode)
+        return grounded(query.question,key,mode=query.mode,lang=lang)
     except FileNotFoundError:
         raise HTTPException(409,"请先运行 python filings.py 与 python setup_neural.py 准备数据")
     except (SystemExit,httpx.HTTPError):

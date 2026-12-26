@@ -7,6 +7,14 @@ client = TestClient(app)
 
 
 class WebTests(unittest.TestCase):
+    def test_english_review(self):
+        self.assertIn('href="/en"', client.get("/").text)
+        self.assertIn("Risk workbench", client.get("/en").text)
+        case = client.post("/analysis?lang=en", json={"mode":"liquidity"}).json()
+        self.assertIn("Current ratio: 0.80", case["draft"])
+        result = client.post("/review/"+case["id"], json={"decision":"approve"})
+        self.assertEqual(result.json()["report"], case["draft"])
+
     def test_approve_once(self):
         draft = client.post("/analysis",json={"mode":"liquidity"}).json()
         self.assertNotIn("report",draft)
