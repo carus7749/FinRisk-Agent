@@ -1,0 +1,134 @@
+{
+  "sha256": "e88c300dcc58dcc93a88fa4afc6bd7b2e63a2095c7a6479d49d57692e1d19a6d",
+  "rows": {
+    "Total revenue": {
+      "page": 40,
+      "values": {
+        "2025": 281724,
+        "2024": 245122,
+        "2023": 211915
+      },
+      "section": "income-statements"
+    },
+    "Net income": {
+      "page": 40,
+      "values": {
+        "2025": 101832,
+        "2024": 88136,
+        "2023": 72361
+      },
+      "section": "income-statements"
+    },
+    "Operating income": {
+      "page": 40,
+      "values": {
+        "2025": 128528,
+        "2024": 109433,
+        "2023": 88523
+      },
+      "section": "income-statements"
+    },
+    "Research and development": {
+      "page": 40,
+      "values": {
+        "2025": 32488,
+        "2024": 29510,
+        "2023": 27195
+      },
+      "section": "income-statements"
+    },
+    "Gross margin": {
+      "page": 40,
+      "values": {
+        "2025": 193893,
+        "2024": 171008,
+        "2023": 146052
+      },
+      "section": "income-statements"
+    },
+    "Total cost of revenue": {
+      "page": 40,
+      "values": {
+        "2025": 87831,
+        "2024": 74114,
+        "2023": 65863
+      },
+      "section": "income-statements"
+    },
+    "Total current assets": {
+      "page": 42,
+      "values": {
+        "2025": 191131,
+        "2024": 159734
+      },
+      "section": "balance-sheets"
+    },
+    "Total current liabilities": {
+      "page": 42,
+      "values": {
+        "2025": 141218,
+        "2024": 125286
+      },
+      "section": "balance-sheets"
+    },
+    "Total assets": {
+      "page": 42,
+      "values": {
+        "2025": 619003,
+        "2024": 512163
+      },
+      "section": "balance-sheets"
+    },
+    "Total liabilities": {
+      "page": 42,
+      "values": {
+        "2025": 275524,
+        "2024": 243686
+      },
+      "section": "balance-sheets"
+    },
+    "Cash and cash equivalents": {
+      "page": 42,
+      "values": {
+        "2025": 30242,
+        "2024": 18315
+      },
+      "section": "balance-sheets"
+    },
+    "Total cash, cash equivalents, and short-term investments": {
+      "page": 42,
+      "values": {
+        "2025": 94565,
+        "2024": 75543
+      },
+      "section": "balance-sheets"
+    },
+    "Net cash from operations": {
+      "page": 43,
+      "values": {
+        "2025": 136162,
+        "2024": 118548,
+        "2023": 87582
+      },
+      "section": "cash-flows-statements"
+    },
+    "Additions to property and equipment": {
+      "page": 43,
+      "values": {
+        "2025": -64551,
+        "2024": -44477,
+        "2023": -28107
+      },
+      "section": "cash-flows-statements"
+    },
+    "Common stock cash dividends paid": {
+      "page": 43,
+      "values": {
+        "2025": -24082,
+        "2024": -21771,
+        "2023": -19800
+      },
+      "section": "cash-flows-statements"
+    }
+  }
+}

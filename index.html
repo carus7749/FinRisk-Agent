@@ -205,6 +205,11 @@ async function findFacts(){
  const n=document.createElement('strong');n.textContent=value.toLocaleString('en-US');item.append(document.createElement('br'),n);line.append(item)}
  const link=document.createElement('a');link.href=fact.url;link.target='_blank';link.rel='noopener';link.style.marginTop='12px'
  link.textContent='核对微软年报 · '+({'income-statements':'利润表','balance-sheets':'资产负债表','cash-flows-statements':'现金流量表'})[fact.section]+' ↗';box.append(link)
+ if(fact.pdf){
+ const pdf=link.cloneNode(false);pdf.href=fact.pdf.url;pdf.style.marginLeft='8px'
+ pdf.textContent=(document.documentElement.lang==='en'?'PDF match · p. ':'PDF 核对一致 · 第 ')+fact.pdf.page+(document.documentElement.lang==='en'?'':' 页')+' ↗'
+ box.append(pdf)
+ }
  }
  }catch(e){out.textContent=e.message}
 }

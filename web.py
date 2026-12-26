@@ -116,7 +116,10 @@ class FilingQuery(BaseModel):
 @app.post("/filing")
 def filing(query:FilingQuery):
     from filings import answer
-    return answer(query.question)
+    from pdf_audit import attach
+    result = answer(query.question)
+    attach(result.get("evidence", []))
+    return result
 
 
 class SearchQuery(FilingQuery):

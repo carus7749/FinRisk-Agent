@@ -12,6 +12,14 @@ A local financial review workbench built with FastAPI, LangGraph, LightGBM and S
 | --- | --- | --- |
 | ![SHAP contributions](docs/scoring.png) | ![Review budget and recall](docs/dashboard.png) | ![Microsoft FY2025 statement sources](docs/filings.png) |
 
+## PDF and HTML reconciliation
+
+Open Annual report and enter `2025 total revenue and net income`. The HTML link opens the original statement. The PDF link points to the corresponding page in the [archived Microsoft FY2025 annual report](https://www.annualreports.com/HostedData/AnnualReports/PDF/NASDAQ_MSFT_2025.pdf). Some PDF viewers ignore page anchors, so the page number also appears in the button.
+
+Run `python pdf_audit.py` with the web dependencies to fetch the PDF into data/, verify its SHA-256 and rebuild [the evidence snapshot](pdf_evidence.json). The parser checks titles, units, year order, column counts and accounting negatives on pages 40, 42 and 43. All 39 selected amounts across 15 line items matched the HTML index. A failed rebuild leaves the previous snapshot intact. The UI compares queried amounts against that snapshot without downloading documents at request time.
+
+This checks consistency across two representations of one filing. It does not measure extraction accuracy across issuers. The parser targets this specific text PDF and does not handle scans.
+
 ## MAS credit risk search
 
 Open **MAS credit risk** and try `4.5.1`, `行业集中度` or `Who approves the stress testing policy?`. The [search screen](docs/policy.png) and POST /policy use 12 manually paraphrased notes from [MAS Guidelines on Risk Management Practices — Credit Risk](https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/credit-risk.pdf). Verify the clause and edition in the PDF. The source site may return a maintenance page. Notes are offline research aids, never applied to scoring or approval. They do not cover the full document or establish current compliance.
