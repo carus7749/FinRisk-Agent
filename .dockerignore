@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!requirements*.txt
+!*.py
+!index.html
+!metrics.json
+!retrieval_metrics.json
+!msft_facts.json
+!neural.sha256

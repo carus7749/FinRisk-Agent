@@ -1,0 +1,11 @@
+services:
+  finrisk:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    volumes:
+      - research:/app/data
+volumes:
+  research:

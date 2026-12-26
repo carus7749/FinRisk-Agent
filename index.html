@@ -1,0 +1,239 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinRisk · 风险分析台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#183734;font:15px/1.6 system-ui}header{background:#103732;color:white;padding:18px 6%;font-size:21px;font-weight:650}header span{float:right;font-size:13px;color:#b8dccd;margin-top:6px}main{max-width:1160px;padding:0 24px;margin:34px auto}h1{font-size:30px;margin:0 0 20px}h2{font-size:18px;margin:0 0 16px}small,label{display:block;color:#526b65;font-size:13px}section,aside{background:white;border:1px solid #dce3de;border-radius:16px;padding:24px;min-width:0}form,.row{display:flex;gap:12px;align-items:end;flex-wrap:wrap}input,select,button,a{font:inherit;border:1px solid #cdd8d1;color:inherit;background:white;border-radius:8px;padding:10px 15px;display:inline-block;text-decoration:none}select,input{display:block;margin-top:6px;width:100%}button,a{cursor:pointer}button:hover{border-color:#12725d}button:disabled{opacity:.45;cursor:default}.go,a{background:#126453;color:white;border-color:#126453}.grow{flex:1;min-width:150px}.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin-top:18px}strong{font-size:38px;letter-spacing:-1px;font-variant-numeric:tabular-nums}article{flex:1}hr{border:0;border-top:1px solid #e2eae5;margin:20px 0}.bar{height:11px;border-radius:5px;background:#edf1ed;margin:5px 0 14px;overflow:hidden}.bar i{display:block;height:100%;background:#258472}.bar i.alert{background:#c26b39}pre{font:14px/1.9 system-ui;white-space:pre-wrap;overflow-wrap:anywhere}#status{float:right;background:#fbefd6;color:#83510b;padding:4px 10px;border-radius:6px;font-size:13px}#msg{color:#943e29}footer{margin:20px 0;font-size:13px;color:#54726c}[hidden]{display:none!important}@media(max-width:790px){.grid{grid-template-columns:1fr}main{padding:0 12px}section,aside{padding:18px}header span{display:none}}
+</style>
+<header><span>本地工作区　 /　 仅供演示</span>◩　FinRisk Agent</header>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}nav button{border:0;background:transparent;color:#546d66;font-weight:600}nav .active{background:#dceae4;color:#104d42}
+#dash h1{margin:0}#dash .grid{grid-template-columns:1.25fr 1fr}
+#dash .row{align-items:start}#dash strong{font-size:30px;white-space:nowrap}
+#dash section{margin-top:18px}#dash input{padding:0;accent-color:#126453}
+#dash table{width:100%;font-size:14px;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+#dash td,#dash th{padding:7px 2px;border-bottom:1px solid #ebeee9}
+#dash tr>*:first-child{text-align:left}#dash h2 span{float:right;color:#126453}
+#dash .bin{display:grid;grid-template-columns:78px 1fr 52px 40px;align-items:center;gap:8px;font-size:13px;font-variant-numeric:tabular-nums;margin:8px 0;text-align:right}
+#dash .bin>:first-child{text-align:left}#dash .bar{margin:0;height:12px}
+#dash .hit{color:#a84b18}#dash .track{height:16px;border-radius:8px;background:#e6eae5;overflow:hidden;margin:14px 0}
+#fill{background:#18705f;height:100%}
+@media(max-width:800px){#dash .grid{grid-template-columns:1fr}#dash section{padding:16px}#dash strong{font-size:24px}}
+</style>
+<main><nav><button id="homeTab" class="active">单笔分析</button><button id="dashTab">模型评估 Dashboard</button><button id="filingTab">财报问答</button></nav><div id="filing" hidden>
+<h1>财报问答</h1>
+<section>
+<form id="findForm"><label class="grow">Microsoft · 2025 财年年报　/　中英文科目检索<input maxlength="200" id="query" value="微软 2025 年营收和净利润是多少？" required></label><button class="go">查询原文 →</button></form>
+<div class="row" style="margin:16px 0" id="examples"><button>2025 营收和净利润</button><button>2024 和 2025 经营现金流</button><button>2025 流动资产和流动负债</button></div>
+<details><summary>查看全部可查科目</summary><p>利润表 · 营收、净利润、营业利润、研发费用、毛利、营业成本</p><p>资产负债表 · 流动资产、流动负债、总资产、总负债、现金及现金等价物、现金及短期投资合计</p><p>现金流量表 · 经营现金流、购建固定资产、普通股现金股利</p></details>
+</section>
+<div id="answers" aria-live="polite"></div><section style="margin-top:18px">
+<h2>年报正文 · 证据检索</h2>
+<details style="margin:12px 0"><summary>检索对照实验 · 12 道开发题</summary>
+<div style="overflow:auto"><table id="comparison" style="width:100%;text-align:left;line-height:2"><tr><th>策略</th><th>首条命中</th><th>前三命中</th><th>MRR@3</th><th>P50</th></tr></table></div>
+<small>微软 FY2025 · 按章节计分，耗时仅含预热后的本地检索。小样本结果不代表回答准确率。</small></details>
+<form id="researchForm"><label>检索策略<select id="strategy"><option value="bm25">BM25 · 快速</option><option value="dense">MiniLM 向量</option><option value="hybrid">BM25 + MiniLM</option><option value="rerank">混合 + Cross-Encoder</option><option value="baseline">原版 BM25 + SVD</option></select></label><label class="grow">微软 FY2025 · 英文原文，支持常用中文财务词<input id="rq" value="为什么有效税率下降？" required maxlength="200"></label>
+<button class="go" id="searchNow">检索段落</button></form>
+<label style="margin:12px 0"><input id="generate" type="checkbox" disabled style="display:inline;width:auto"> 用 Groq 生成中文解读（发送问题和候选段落）</label>
+<small id="ragInfo">本地检索 · 最多展示 3 条候选证据</small>
+<div id="passages" aria-live="polite"></div></section>
+
+<footer>来源为微软 2025 财年年报，财年截至 6 月 30 日。金额单位为百万美元，负值代表流出或负数。金额查询仅检索表格，不生成投资建议。</footer>
+</div>
+
+<div id="dash" hidden>
+<h1>破产风险模型评估</h1>
+<small>UCI 台湾企业破产数据 · 1999–2009 · 分层五折交叉验证 · 历史样本</small>
+<section class="row" id="stats"></section>
+<div class="grid"><div>
+<section><h2>复核预算模拟 <span id="pct"></span></h2>
+<label>按各折评分从高到低选取，人数向上取整<input id="budget" type="range" min="1" max="100" value="10"></label>
+<div style="display:flex;justify-content:space-between"><small>1%</small><small>100%</small></div>
+<div class="row" id="budgetNumbers"></div>
+<div class="track"><div id="fill"></div></div><div id="explain" aria-live="polite"></div>
+<small id="precision"></small><button id="resetBudget" style="margin-top:16px">恢复 10% 预算</button></section>
+<section><h2>模型表现 · 五折均值</h2><table><thead><tr><th>模型</th><th>ROC-AUC</th><th>AP</th><th>KS</th></tr></thead><tbody id="modelRows"></tbody></table>
+<small style="margin-top:12px">AP 为平均精确率。预算模拟仅使用 LightGBM 折外评分。</small></section></div>
+<section><h2>LightGBM 评分分布</h2>
+<div class="bin"><b>分数区间</b><span></span><b>样本</b><b class="hit">破产</b></div><div id="bins"></div>
+<hr><small>条长按各区间样本数的平方根缩放。区间含左端点，最后一档含 1。分数未经概率校准，不能解读为实际破产概率。</small></section></div>
+<footer>评估基于匿名记录的随机分层划分，未做跨期验证。与单笔分析中的模拟财报相互独立。</footer></div>
+<div id="workbench"><h1>风险分析台</h1>
+
+<section><form id="form"><label>分析方式<select id="mode"><option value="liquidity">季度流动性</option><option value="score">破产风险评分</option><option value="live">自然语言 · Groq</option></select></label>
+<label class="grow" id="liq">模拟报表<select id="quarter"><option>A001 2026Q2</option><option>A001 2026Q1</option><option>B002 2026Q2</option></select></label>
+<label class="grow" id="num" hidden>UCI 样本编号（1–6819）<input type="number" min="1" max="6819" value="1" id="sample"></label>
+<label class="grow" id="ask" hidden>仅发送模拟问题及工具所需数据<input id="question" maxlength="500" value="分析样本 1 的破产风险"></label>
+<button class="go" id="run">开始分析 →</button></form><div id="msg" role="status"></div></section>
+<div class="grid" id="grid" hidden><section><h2 id="title"></h2><div class="row" id="numbers"></div><hr><h2 id="subtitle"></h2><div id="bars"></div><small id="note"></small></section>
+<aside><span id="status"></span><h2>报告复核</h2><pre id="draft"></pre><hr><div class="row"><button class="go" id="approve">批准报告</button><button id="reject">驳回</button><a hidden id="save">下载报告 ↓</a></div></aside></div>
+<footer>模拟财报和 UCI 匿名样本相互独立。审批仅在本机有效，30 分钟后过期。切换查询将离开当前草稿。</footer></div></main>
+<script>
+const $=x=>document.getElementById(x)
+let token,online=false,busy=false
+function reset(){
+ $('grid').hidden=true
+ for(const [id,v] of Object.entries({liq:'liquidity',num:'score',ask:'live'})) $(id).hidden=$('mode').value!==v
+ const disabled=$('mode').value==='live'&&!online
+ $('msg').textContent=disabled?'未配置 GROQ_API_KEY。设置后重启服务即可使用在线模式。':''
+ $('run').disabled=busy||disabled
+ if($('save').href) URL.revokeObjectURL($('save').href)
+ $('save').hidden=true
+}
+function lock(on){
+ busy=on
+ for(const e of $('form').elements)e.disabled=on
+ $('approve').disabled=$('reject').disabled=on
+}
+async function post(url,body){
+ const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+ const data=await r.json()
+ if(!r.ok)throw Error(typeof data.detail==='string'?data.detail:'请检查输入')
+ return data
+}
+function add(id,tag,text){
+ const e=document.createElement(tag);e.textContent=text;$(id).append(e);return e
+}
+function metric(label,value){
+ const a=add('numbers','article','');const v=document.createElement('strong');v.textContent=value;a.append(label,document.createElement('br'),v)
+}
+function bar(label,n,max,alert){
+ add('bars','div',label)
+ const b=add('bars','div','');b.className='bar'
+ const i=document.createElement('i');i.style.width=100*Math.abs(n)/max+'%';if(alert)i.className='alert';b.append(i)
+}
+function show(d){
+ token=d.id;$('numbers').replaceChildren();$('bars').replaceChildren()
+ const m=d.local.memo,s=d.local
+ if(m){
+ $('title').textContent=m.company+'  /  '+m.period+'  ·  模拟财报'
+ metric('流动比率',m.current_ratio.toFixed(2));metric('营运资本（万元）',m.current_assets-m.current_liabilities)
+ $('subtitle').textContent='流动资产与负债 · 万元'
+ const rows=[d.prior,m].filter(Boolean),max=Math.max(...rows.flatMap(x=>[x.current_assets,x.current_liabilities]))
+ for(const x of rows){
+ bar(x.period+'　资产　'+x.current_assets,x.current_assets,max,false)
+ bar(x.period+'　负债　'+x.current_liabilities,x.current_liabilities,max,true)}
+ $('note').textContent='演示规则：流动比率低于 1 时标记复核。'
+ }else{
+ $('title').textContent='UCI 样本 '+s.sample_id+'  ·  第 '+s.fold+' 折'
+ metric('折外评分',s.score.toFixed(4));metric('折内风险排名','#'+s.rank)
+ $('subtitle').textContent='影响最大的三项特征 · SHAP'
+ const max=Math.max(...s.top.map(x=>Math.abs(x[1])),0.0001)
+ for(const [name,v] of s.top)bar(name+'  '+(v>0?'+':'')+v.toFixed(4),v,max,v>0)
+ $('note').textContent='条长表示贡献绝对值。正值推高评分，负值降低评分。评分未经概率校准。'}
+ $('draft').textContent=d.draft;$('status').textContent='待复核';$('grid').hidden=false
+}
+async function run(){
+ if(busy)return
+ reset();if($('run').disabled)return
+ const mode=$('mode').value,[company,period]=$('quarter').value.split(' ')
+ lock(true);$('msg').textContent='分析中…'
+ try{const d=await post('/analysis',{mode,company,period,sample:mode==='score'?Number($('sample').value):1,question:$('question').value})
+ show(d);$('msg').textContent=''}catch(e){$('msg').textContent=e.message}finally{lock(false)}
+}
+async function decide(decision){
+ lock(true)
+ try{const d=await post('/review/'+token,{decision})
+ $('status').textContent=d.report?'已批准':'已驳回'
+ if(d.report){const a=$('save');a.href=URL.createObjectURL(new Blob([d.report],{type:'text/plain;charset=utf-8'}));a.download='FinRisk-'+token.slice(0,8)+'.txt';a.hidden=false}
+ }catch(e){$('msg').textContent=e.message}finally{lock(false);$('approve').disabled=$('reject').disabled=true}
+}
+$('form').onsubmit=e=>{e.preventDefault();run()}
+$('form').oninput=reset
+$('approve').onclick=()=>decide('approve');$('reject').onclick=()=>decide('reject')
+fetch('/config').then(r=>r.json()).then(d=>{online=d.online;$('generate').disabled=!online;if(!online)$('ragInfo').textContent='本地检索可用 · 设置 GROQ_API_KEY 并重启后可开启中文解读';run()})
+const dataset=/*DATA*/{"bins": [[6463, 90], [112, 19], [68, 23], [47, 16], [39, 19], [35, 21], [22, 9], [19, 13], [9, 6], [5, 4]], "budgets": [[70, 43], [140, 79], [205, 104], [275, 118], [345, 133], [410, 139], [480, 148], [550, 153], [615, 162], [685, 171], [754, 173], [820, 175], [890, 179], [955, 181], [1025, 184], [1095, 187], [1160, 189], [1230, 191], [1299, 192], [1365, 195], [1435, 197], [1504, 201], [1570, 203], [1640, 205], [1705, 209], [1775, 210], [1845, 211], [1910, 211], [1980, 212], [2049, 214], [2115, 215], [2185, 215], [2254, 216], [2320, 216], [2390, 216], [2459, 216], [2525, 216], [2594, 216], [2660, 216], [2730, 216], [2799, 216], [2865, 216], [2935, 216], [3004, 216], [3070, 216], [3139, 216], [3209, 216], [3275, 217], [3344, 218], [3410, 218], [3480, 218], [3549, 218], [3615, 218], [3685, 218], [3754, 218], [3820, 218], [3889, 218], [3959, 218], [4025, 218], [4094, 218], [4164, 218], [4230, 218], [4299, 218], [4365, 218], [4434, 218], [4504, 218], [4570, 218], [4639, 218], [4709, 218], [4775, 218], [4844, 218], [4914, 218], [4979, 218], [5049, 218], [5115, 218], [5184, 219], [5254, 219], [5320, 220], [5389, 220], [5459, 220], [5525, 220], [5594, 220], [5664, 220], [5729, 220], [5799, 220], [5869, 220], [5934, 220], [6004, 220], [6070, 220], [6139, 220], [6209, 220], [6274, 220], [6344, 220], [6414, 220], [6479, 220], [6549, 220], [6619, 220], [6684, 220], [6754, 220], [6819, 220]], "models": {"logistic": {"auc": 0.9335757507879123, "ap": 0.43019131782770337, "ks": 0.7595242033680244}, "lightgbm": {"auc": 0.9377523120445617, "ap": 0.4494261743023106, "ks": 0.7498189629425414}}}/*ENDDATA*/
+function switchTab(dash){
+ $('filing').hidden=true;$('filingTab').classList.remove('active')
+ $('dash').hidden=!dash;$('workbench').hidden=dash
+ $('homeTab').classList.toggle('active',!dash);$('dashTab').classList.toggle('active',dash)
+}
+$('homeTab').onclick=()=>switchTab(false)
+$('dashTab').onclick=()=>switchTab(true)
+function stat(id,title,value){
+ const el=add(id,'article',title);el.append(document.createElement('br'))
+ const num=document.createElement('strong');num.textContent=value;el.append(num)
+}
+const [total,positives]=dataset.budgets[99]
+stat('stats','折外样本',total.toLocaleString('en-US'))
+stat('stats','破产样本',positives)
+stat('stats','破产占比',(100*positives/total).toFixed(2)+'%')
+stat('stats','LightGBM AUC',dataset.models.lightgbm.auc.toFixed(4))
+function updateBudget(){
+ const pct=Number($('budget').value),[n,h]=dataset.budgets[pct-1]
+ $('pct').textContent='前 '+pct+'%';$('budgetNumbers').replaceChildren()
+ stat('budgetNumbers','复核样本',n);stat('budgetNumbers','命中破产样本',h);stat('budgetNumbers','召回率',(100*h/positives).toFixed(1)+'%')
+ $('fill').style.width=(100*h/positives)+'%'
+ $('explain').textContent='共 '+positives+' 条破产样本，覆盖 '+h+' 条，漏掉 '+(positives-h)+' 条。'
+ $('precision').textContent='复核队列中的破产占比为 '+(100*h/n).toFixed(2)+'%，约为总体的 '+(h*total/(n*positives)).toFixed(2)+' 倍。'
+}
+$('budget').oninput=updateBudget
+$('resetBudget').onclick=()=>{$('budget').value=10;updateBudget()}
+updateBudget()
+for(const [k,v] of Object.entries(dataset.models)){
+ const tr=add('modelRows','tr','')
+ for(const item of [k==='lightgbm'?'LightGBM':'逻辑回归',v.auc.toFixed(4),v.ap.toFixed(4),v.ks.toFixed(4)]){
+ const cell=document.createElement('td');cell.textContent=item;tr.append(cell)}
+}
+const maxCount=Math.max(...dataset.bins.map(x=>x[0]))
+dataset.bins.forEach(([n,h],i)=>{
+ const line=add('bins','div','');line.className='bin'
+ line.innerHTML='<span>'+(i/10).toFixed(1)+'–'+((i+1)/10).toFixed(1)+'</span><div class="bar"><i style="width:'+100*Math.sqrt(n/maxCount)+'%"></i></div><span>'+n+'</span><span class="hit">'+h+'</span>'
+})
+async function findFacts(){
+ const out=$('answers');out.textContent='正在检索…'
+ const query=$('query').value
+ try{
+ const r=await post('/filing',{question:query})
+ if(query!==$('query').value)return
+ out.replaceChildren()
+ if(r.error){add('answers','section',r.error);return}
+ for(const fact of r.evidence){
+ const box=add('answers','section','');box.style.marginTop='16px'
+ const title=document.createElement('h2');title.textContent=fact.label+'  /  '+fact.name;box.append(title)
+ const line=document.createElement('div');line.className='row';box.append(line)
+ for(const [year,value] of Object.entries(fact.values)){
+ const item=document.createElement('article');item.textContent='FY '+year+' · 百万美元'
+ const n=document.createElement('strong');n.textContent=value.toLocaleString('en-US');item.append(document.createElement('br'),n);line.append(item)}
+ const link=document.createElement('a');link.href=fact.url;link.target='_blank';link.rel='noopener';link.style.marginTop='12px'
+ link.textContent='核对微软年报 · '+({'income-statements':'利润表','balance-sheets':'资产负债表','cash-flows-statements':'现金流量表'})[fact.section]+' ↗';box.append(link)
+ }
+ }catch(e){out.textContent=e.message}
+}
+$('findForm').onsubmit=e=>{e.preventDefault();findFacts()}
+$('query').oninput=()=>$('answers').replaceChildren()
+$('examples').onclick=e=>{if(e.target.tagName==='BUTTON'){$('query').value=e.target.textContent;findFacts()}}
+$('filingTab').onclick=()=>{
+ switchTab(false);$('homeTab').classList.remove('active');$('filingTab').classList.add('active')
+ $('workbench').hidden=true;$('filing').hidden=false;findFacts()
+}
+$('rq').oninput=()=>$('passages').replaceChildren()
+$('researchForm').onsubmit=async e=>{
+ e.preventDefault()
+ const q=$('rq').value, area=$('passages')
+ $('strategy').disabled=true;$('searchNow').disabled=true;area.textContent='正在检索…'
+ try{
+ const result=await post('/research',{mode:$('strategy').value,question:q,generate:$('generate').checked})
+ if(q!==$('rq').value)return
+ area.replaceChildren()
+ if(!result.evidence.length)area.textContent='没有匹配的证据，请尝试英文关键词或更换科目。'
+ if(result.notice)add('passages','p',result.notice)
+ if(result.answer){
+ add('passages','h2','AI 解读 · '+result.source)
+ add('passages','p',result.answer)
+ add('passages','small','原文摘录：'+result.quote+' · 请核对语义及单位。')
+ }
+ for(const doc of result.evidence){
+ add('passages','hr','')
+ add('passages','small',doc.id+'  /  '+doc.section)
+ add('passages','p',doc.text)
+ const link=add('passages','a','打开对应章节 ↗')
+ link.href=doc.url;link.target='_blank';link.rel='noopener'
+ }
+ }catch(err){area.textContent=err.message}finally{$('strategy').disabled=false;$('searchNow').disabled=false}
+}
+$('strategy').onchange=()=>$('passages').replaceChildren()
+fetch('/benchmark').then(r=>r.json()).then(stats=>{
+ for(const option of $('strategy').options){
+ const m=stats[option.value],row=$('comparison').insertRow()
+ for(const v of [option.text,m.hit1+'/12',m.hit3+'/12',m.mrr3,m.p50_ms.toFixed(2)+' ms'])row.insertCell().textContent=v
+ }
+})
+</script></html>

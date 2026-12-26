@@ -1,0 +1,702 @@
+{
+  "baseline": {
+    "hit1": 11,
+    "hit3": 12,
+    "mrr3": 0.9583,
+    "p50_ms": 0.403,
+    "rows": [
+      {
+        "question": "微软如何对冲外汇风险",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 1.054,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "折旧费用是多少",
+        "target": "property-equipment",
+        "rank": 1,
+        "ms": 0.828,
+        "ids": [
+          "P488-0",
+          "P406-0",
+          "P287-0"
+        ]
+      },
+      {
+        "question": "商誉减值",
+        "target": "goodwill",
+        "rank": 1,
+        "ms": 0.402,
+        "ids": [
+          "P504-0",
+          "P501-0",
+          "P503-0"
+        ]
+      },
+      {
+        "question": "为什么有效税率下降",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.404,
+        "ids": [
+          "P523-0",
+          "P522-0",
+          "P283-0"
+        ]
+      },
+      {
+        "question": "剩余履约义务",
+        "target": "unearned-revenue",
+        "rank": 1,
+        "ms": 1.808,
+        "ids": [
+          "P538-0",
+          "P381-0",
+          "P377-0"
+        ]
+      },
+      {
+        "question": "微软的股票回购计划",
+        "target": "stockholders-equity-2",
+        "rank": 1,
+        "ms": 0.458,
+        "ids": [
+          "P553-0",
+          "P552-0",
+          "P311-0"
+        ]
+      },
+      {
+        "question": "Operating leases",
+        "target": "leases",
+        "rank": 1,
+        "ms": 0.319,
+        "ids": [
+          "P539-0",
+          "P432-0",
+          "P434-0"
+        ]
+      },
+      {
+        "question": "Activision Blizzard acquisition",
+        "target": "business-combinations",
+        "rank": 1,
+        "ms": 0.296,
+        "ids": [
+          "P491-0",
+          "P277-0",
+          "P253-0"
+        ]
+      },
+      {
+        "question": "How is goodwill tested for impairment?",
+        "target": "goodwill",
+        "rank": 2,
+        "ms": 0.287,
+        "ids": [
+          "P436-0",
+          "P504-0",
+          "P328-0"
+        ]
+      },
+      {
+        "question": "foreign currency hedged",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.286,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "effective tax rate decrease",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.282,
+        "ids": [
+          "P523-0",
+          "P522-0",
+          "P283-0"
+        ]
+      },
+      {
+        "question": "Net cash from operations",
+        "target": "discussion-analysis",
+        "rank": 1,
+        "ms": 2.088,
+        "ids": [
+          "P298-0",
+          "P291-0",
+          "P423-0"
+        ]
+      }
+    ]
+  },
+  "bm25": {
+    "hit1": 11,
+    "hit3": 12,
+    "mrr3": 0.9583,
+    "p50_ms": 0.2465,
+    "rows": [
+      {
+        "question": "微软如何对冲外汇风险",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.266,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "折旧费用是多少",
+        "target": "property-equipment",
+        "rank": 1,
+        "ms": 0.298,
+        "ids": [
+          "P488-0",
+          "P287-0",
+          "P591-0"
+        ]
+      },
+      {
+        "question": "商誉减值",
+        "target": "goodwill",
+        "rank": 1,
+        "ms": 0.316,
+        "ids": [
+          "P504-0",
+          "P501-0",
+          "P503-0"
+        ]
+      },
+      {
+        "question": "为什么有效税率下降",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.256,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P522-0"
+        ]
+      },
+      {
+        "question": "剩余履约义务",
+        "target": "unearned-revenue",
+        "rank": 1,
+        "ms": 0.227,
+        "ids": [
+          "P538-0",
+          "P381-0",
+          "P369-0"
+        ]
+      },
+      {
+        "question": "微软的股票回购计划",
+        "target": "stockholders-equity-2",
+        "rank": 1,
+        "ms": 1.803,
+        "ids": [
+          "P553-0",
+          "P552-0",
+          "P311-0"
+        ]
+      },
+      {
+        "question": "Operating leases",
+        "target": "leases",
+        "rank": 1,
+        "ms": 0.372,
+        "ids": [
+          "P539-0",
+          "P432-0",
+          "P541-0"
+        ]
+      },
+      {
+        "question": "Activision Blizzard acquisition",
+        "target": "business-combinations",
+        "rank": 1,
+        "ms": 0.237,
+        "ids": [
+          "P491-0",
+          "P277-0",
+          "P253-0"
+        ]
+      },
+      {
+        "question": "How is goodwill tested for impairment?",
+        "target": "goodwill",
+        "rank": 2,
+        "ms": 0.232,
+        "ids": [
+          "P436-0",
+          "P504-0",
+          "P328-0"
+        ]
+      },
+      {
+        "question": "foreign currency hedged",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.219,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "effective tax rate decrease",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.223,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P522-0"
+        ]
+      },
+      {
+        "question": "Net cash from operations",
+        "target": "discussion-analysis",
+        "rank": 1,
+        "ms": 0.218,
+        "ids": [
+          "P298-0",
+          "P291-0",
+          "P423-0"
+        ]
+      }
+    ]
+  },
+  "dense": {
+    "hit1": 9,
+    "hit3": 12,
+    "mrr3": 0.875,
+    "p50_ms": 0.825,
+    "rows": [
+      {
+        "question": "微软如何对冲外汇风险",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.946,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "折旧费用是多少",
+        "target": "property-equipment",
+        "rank": 1,
+        "ms": 0.806,
+        "ids": [
+          "P488-0",
+          "P430-0",
+          "P591-0"
+        ]
+      },
+      {
+        "question": "商誉减值",
+        "target": "goodwill",
+        "rank": 2,
+        "ms": 0.701,
+        "ids": [
+          "P436-0",
+          "P504-0",
+          "P503-0"
+        ]
+      },
+      {
+        "question": "为什么有效税率下降",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.787,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "剩余履约义务",
+        "target": "unearned-revenue",
+        "rank": 1,
+        "ms": 0.845,
+        "ids": [
+          "P538-0",
+          "P369-0",
+          "P334-0"
+        ]
+      },
+      {
+        "question": "微软的股票回购计划",
+        "target": "stockholders-equity-2",
+        "rank": 1,
+        "ms": 0.906,
+        "ids": [
+          "P552-0",
+          "P553-0",
+          "P554-0"
+        ]
+      },
+      {
+        "question": "Operating leases",
+        "target": "leases",
+        "rank": 2,
+        "ms": 0.605,
+        "ids": [
+          "P432-0",
+          "P541-0",
+          "P539-0"
+        ]
+      },
+      {
+        "question": "Activision Blizzard acquisition",
+        "target": "business-combinations",
+        "rank": 1,
+        "ms": 0.776,
+        "ids": [
+          "P491-0",
+          "P273-0",
+          "P253-0"
+        ]
+      },
+      {
+        "question": "How is goodwill tested for impairment?",
+        "target": "goodwill",
+        "rank": 2,
+        "ms": 1.133,
+        "ids": [
+          "P436-0",
+          "P504-0",
+          "P503-0"
+        ]
+      },
+      {
+        "question": "foreign currency hedged",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.92,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "effective tax rate decrease",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.844,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "Net cash from operations",
+        "target": "discussion-analysis",
+        "rank": 1,
+        "ms": 0.762,
+        "ids": [
+          "P298-0",
+          "P291-0",
+          "P398-0"
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "hit1": 10,
+    "hit3": 12,
+    "mrr3": 0.9167,
+    "p50_ms": 0.82,
+    "rows": [
+      {
+        "question": "微软如何对冲外汇风险",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.782,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "折旧费用是多少",
+        "target": "property-equipment",
+        "rank": 1,
+        "ms": 0.894,
+        "ids": [
+          "P488-0",
+          "P591-0",
+          "P449-0"
+        ]
+      },
+      {
+        "question": "商誉减值",
+        "target": "goodwill",
+        "rank": 1,
+        "ms": 0.856,
+        "ids": [
+          "P504-0",
+          "P436-0",
+          "P501-0"
+        ]
+      },
+      {
+        "question": "为什么有效税率下降",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.907,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "剩余履约义务",
+        "target": "unearned-revenue",
+        "rank": 1,
+        "ms": 0.937,
+        "ids": [
+          "P538-0",
+          "P369-0",
+          "P386-0"
+        ]
+      },
+      {
+        "question": "微软的股票回购计划",
+        "target": "stockholders-equity-2",
+        "rank": 1,
+        "ms": 0.956,
+        "ids": [
+          "P552-0",
+          "P553-0",
+          "P311-0"
+        ]
+      },
+      {
+        "question": "Operating leases",
+        "target": "leases",
+        "rank": 2,
+        "ms": 0.65,
+        "ids": [
+          "P432-0",
+          "P539-0",
+          "P541-0"
+        ]
+      },
+      {
+        "question": "Activision Blizzard acquisition",
+        "target": "business-combinations",
+        "rank": 1,
+        "ms": 0.765,
+        "ids": [
+          "P491-0",
+          "P273-0",
+          "P253-0"
+        ]
+      },
+      {
+        "question": "How is goodwill tested for impairment?",
+        "target": "goodwill",
+        "rank": 2,
+        "ms": 0.82,
+        "ids": [
+          "P436-0",
+          "P504-0",
+          "P328-0"
+        ]
+      },
+      {
+        "question": "foreign currency hedged",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 0.775,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "effective tax rate decrease",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 0.82,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "Net cash from operations",
+        "target": "discussion-analysis",
+        "rank": 1,
+        "ms": 0.805,
+        "ids": [
+          "P298-0",
+          "P291-0",
+          "P454-0"
+        ]
+      }
+    ]
+  },
+  "rerank": {
+    "hit1": 10,
+    "hit3": 12,
+    "mrr3": 0.8889,
+    "p50_ms": 62.086,
+    "rows": [
+      {
+        "question": "微软如何对冲外汇风险",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 37.491,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "折旧费用是多少",
+        "target": "property-equipment",
+        "rank": 1,
+        "ms": 55.195,
+        "ids": [
+          "P488-0",
+          "P406-0",
+          "P449-0"
+        ]
+      },
+      {
+        "question": "商誉减值",
+        "target": "goodwill",
+        "rank": 1,
+        "ms": 61.068,
+        "ids": [
+          "P504-0",
+          "P329-0",
+          "P436-0"
+        ]
+      },
+      {
+        "question": "为什么有效税率下降",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 94.131,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "剩余履约义务",
+        "target": "unearned-revenue",
+        "rank": 1,
+        "ms": 87.451,
+        "ids": [
+          "P538-0",
+          "P383-0",
+          "P369-0"
+        ]
+      },
+      {
+        "question": "微软的股票回购计划",
+        "target": "stockholders-equity-2",
+        "rank": 1,
+        "ms": 55.03,
+        "ids": [
+          "P553-0",
+          "P552-0",
+          "P555-0"
+        ]
+      },
+      {
+        "question": "Operating leases",
+        "target": "leases",
+        "rank": 3,
+        "ms": 69.275,
+        "ids": [
+          "P432-0",
+          "P433-0",
+          "P539-0"
+        ]
+      },
+      {
+        "question": "Activision Blizzard acquisition",
+        "target": "business-combinations",
+        "rank": 1,
+        "ms": 49.353,
+        "ids": [
+          "P491-0",
+          "P253-0",
+          "P273-0"
+        ]
+      },
+      {
+        "question": "How is goodwill tested for impairment?",
+        "target": "goodwill",
+        "rank": 3,
+        "ms": 63.104,
+        "ids": [
+          "P436-0",
+          "P328-0",
+          "P503-0"
+        ]
+      },
+      {
+        "question": "foreign currency hedged",
+        "target": "derivatives",
+        "rank": 1,
+        "ms": 47.258,
+        "ids": [
+          "P469-0",
+          "P468-0",
+          "P347-0"
+        ]
+      },
+      {
+        "question": "effective tax rate decrease",
+        "target": "income-taxes",
+        "rank": 1,
+        "ms": 93.418,
+        "ids": [
+          "P523-0",
+          "P283-0",
+          "P284-0"
+        ]
+      },
+      {
+        "question": "Net cash from operations",
+        "target": "discussion-analysis",
+        "rank": 1,
+        "ms": 88.673,
+        "ids": [
+          "P298-0",
+          "P291-0",
+          "P416-0"
+        ]
+      }
+    ]
+  }
+}
