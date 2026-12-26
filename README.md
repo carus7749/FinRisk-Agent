@@ -4,6 +4,8 @@ A local financial review workbench built with FastAPI, LangGraph, LightGBM and S
 
 **Try it without a key.** Open the quarterly analysis for A001, compare Q1 and Q2, then approve or reject the draft. Move the dashboard slider from 10% to 20% to see how the number of historical bankruptcy cases captured changes from 171 to 195. These two views use separate datasets.
 
+[Three-minute demo and architecture](docs/demo.md) · [Bilingual project summary](docs/portfolio.md) · [Evaluation records](release_metrics.json)
+
 ## Product tour
 
 ![Quarterly review of synthetic company A001 with a pending approval](docs/liquidity.png)
@@ -34,6 +36,25 @@ BM25 runs without downloads. After neural setup, compare the same query with Min
 | Hybrid + cross-encoder | 22/24 | 22/24 | 0.9167 |
 
 Run `python eval_policy.py` after neural setup. [Per-query results](policy_metrics.json) include misses. Two hand-written prompts target each clause, including paraphrases added after the first 12 direct queries saturated all methods. Each has one reference clause. These are development retrieval metrics, with no held-out estimate or generated-answer evaluation.
+
+## Held-out queries and failure analysis
+
+[Freeze commit](https://github.com/carus7749/FinRisk-Agent/commit/5f98135) · [Prompts](holdout.json) · [Results](release_metrics.json)
+
+The same 12 notes were searched with 24 new English and Chinese questions plus eight unsupported probes. The prompts were written with knowledge of the corpus and committed before running the benchmark. This tests new phrasing on known clauses. Each positive has one reference clause. No retrieval parameters changed after the freeze.
+
+| Pipeline | Hit@1 | Hit@3 | MRR@3 | Empty on unsupported |
+|---|---:|---:|---:|---:|
+| BM25 | 13/24 | 16/24 | 0.5903 | 5/8 |
+| MiniLM | 17/24 | 23/24 | 0.8194 | 3/8 |
+| Hybrid | 16/24 | 22/24 | 0.7639 | 3/8 |
+| Hybrid + cross-encoder | 20/24 | 22/24 | 0.8681 | 3/8 |
+
+Reranking improved first position over hybrid alone by four hits. Dense search found one more reference in the top three. Five unsupported probes still returned candidates with reranking. An empty result measures retrieval abstention only.
+
+### Citation stress test
+
+Across four synthetic financial claims, the original quote, source and number checks blocked 12 of 24 unsupported variants. Adding bilingual direction, scale and metric checks blocked 24 of 24 while retaining four supported controls. These were targeted regression cases used during development. No live generator or judge was used. The checks cannot establish semantic faithfulness. See [limitations and reproduction](docs/demo.md#reproduce-the-experiments).
 
 ## Workflow
 
@@ -112,7 +133,7 @@ Only /app/data persists across container replacement. Regenerate metrics and HTM
 - **Routing:** python agent_eval.py checks predefined local inputs. Add --live --limit 5 for a small Groq pilot or --live for up to 100 prompts. The runner resumes from reports/. It checks non-invocation for negative cases, not semantic correctness. Live outcomes can change.
 - **Consistency:** python evaluate.py compares the original and revised validators. Narrative accuracy still requires human review.
 - **Ranking:** see metrics.json. Logistic regression had higher mean KS (0.7595). No entity-grouped or out-of-time validation was possible using the supplied fields. Sample IDs are row positions. Scores are uncalibrated. SHAP contributions refer to raw margins.
-- **Retrieval:** see retrieval_metrics.json for per-question ranks and timings. BM25, 64-dimensional SVD baseline, 384-dimensional MiniLM, reciprocal rank fusion and a cross-encoder reranking ten candidates were evaluated on 354 chunks. BM25 tied the baseline for top-1 hits and was faster. Chinese queries use a small terminology dictionary. Quote and number checks do not verify meaning or units. Online filing generation has only been tested with mocked responses.
+- **Retrieval:** see retrieval_metrics.json for per-question ranks and timings. BM25, 64-dimensional SVD baseline, 384-dimensional MiniLM, reciprocal rank fusion and a cross-encoder reranking ten candidates were evaluated on 354 chunks. BM25 tied the baseline for top-1 hits and was faster. Chinese queries use a small terminology dictionary. Keyword checks cover selected units and directions. They cannot verify meaning. Online filing generation has only been tested with mocked responses.
 
 ## Entry points and limitations
 

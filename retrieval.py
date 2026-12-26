@@ -8,6 +8,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.decomposition import TruncatedSVD
 from sklearn.preprocessing import normalize
 from filings import URL
+from claim_checks import compatible
 
 TERMS = {"汇率":"foreign currency", "外汇":"foreign currency", "对冲":"hedged",
          "商誉":"goodwill","减值":"impairment","研发":"research development",
@@ -99,7 +100,7 @@ def grounded(question, key=None, sender=None, mode="baseline", lang="zh"):
         numbers = lambda s:set(re.findall(r"\d+(?:\.\d+)?",s.replace(",","")))
         if (choice["finish_reason"]=="stop" and isinstance(answer,str) and answer.strip()
                 and isinstance(quote,str) and len(quote.strip())>=20 and quote in source["text"]
-                and numbers(answer)<=numbers(quote)):
+                and numbers(answer)<=numbers(quote) and compatible(answer,quote)):
             result.update(answer=answer,source=source["id"],quote=quote)
         else:
             result["notice"]="引用或数字核验未通过，仅展示原文。"

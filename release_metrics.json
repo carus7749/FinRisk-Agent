@@ -1,0 +1,1846 @@
+{
+  "sha256": "44af77868858543a2d055042a89943e170a0a89b0163d4b5bbf9319ccf03f754",
+  "retrieval": {
+    "bm25": {
+      "n": 24,
+      "hit1": 13,
+      "hit3": 16,
+      "mrr3": 0.5903,
+      "unsupported": 8,
+      "abstained": 5,
+      "rows": [
+        {
+          "question": "Two subsidiaries share a parent. Should their borrowing caps be considered together?",
+          "gold": "3.7.1",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What protection applies when a single name dominates our loan book?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "Our portfolio is heavily weighted towards construction. Which controls address this?",
+          "gold": "3.7.2",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "贷款过度集中于一个行业，如何设置限额？",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A customer's finances have weakened since origination. Should the approved line be revisited?",
+          "gold": "3.7.3",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How often should a bank reassess limits when the economy shifts?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.2",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "A director's firm has had a loan written off. What reporting is relevant?",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "关联方借款核销需要跟踪吗？",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How do I watch the health of each facility after disbursement?",
+          "gold": "4.3.1",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What should a lender define for ongoing monitoring of each loan?",
+          "gold": "4.3.1",
+          "hits": [
+            "4.5.3",
+            "4.6.1",
+            "3.8.2"
+          ],
+          "rank": null
+        },
+        {
+          "question": "How can I check if loan officers followed our underwriting rules?",
+          "gold": "4.4.1",
+          "hits": [
+            "4.4.1",
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What periodic process tests adherence to lending guidelines?",
+          "gold": "4.4.1",
+          "hits": [
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "Should classification include exposures outside the balance sheet?",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "表外担保是否也要参与风险分级？",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How can we reconcile an in-house score scale with regulatory grades?",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "银行的内部评级如何对应监管分类？",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What role does the appraised value of security play in loss reserves?",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "估算拨备时如何考虑抵押品的价值？",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What helps flag a troubled loan before the situation gets worse?",
+          "gold": "4.6.1",
+          "hits": [
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the purpose of combining grading with monitoring for weak credits?",
+          "gold": "4.6.1",
+          "hits": [
+            "4.6.1",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Should a portfolio simulation cover restrictions on international payments?",
+          "gold": "4.10.4",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "压力测试要涵盖集中度风险吗？",
+          "gold": "4.10.4",
+          "hits": [
+            "4.10.5",
+            "3.7.2",
+            "4.10.4"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "Does senior management have a role in signing off stress testing procedures?",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.5.1",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "董事会要不要审批压力测试政策？",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What is the statutory minimum paid-up capital for a bank?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How do I report a phishing incident?",
+          "gold": null,
+          "hits": [
+            "3.8.2"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the latest USD SGD exchange rate?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "When must data breaches be disclosed?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How is mortgage interest taxed?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What is the exact limit for credit card fees?",
+          "gold": null,
+          "hits": [
+            "4.3.1",
+            "4.4.1",
+            "3.7.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "存款保险赔付多少？",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What is the minimum loan age in Singapore?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": null
+        }
+      ]
+    },
+    "dense": {
+      "n": 24,
+      "hit1": 17,
+      "hit3": 23,
+      "mrr3": 0.8194,
+      "unsupported": 8,
+      "abstained": 3,
+      "rows": [
+        {
+          "question": "Two subsidiaries share a parent. Should their borrowing caps be considered together?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.7.1",
+            "3.8.2",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What protection applies when a single name dominates our loan book?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.7.1",
+            "3.8.2",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Our portfolio is heavily weighted towards construction. Which controls address this?",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "4.5.1",
+            "3.7.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "贷款过度集中于一个行业，如何设置限额？",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A customer's finances have weakened since origination. Should the approved line be revisited?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.3",
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How often should a bank reassess limits when the economy shifts?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.3",
+            "4.5.4",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A director's firm has had a loan written off. What reporting is relevant?",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "4.3.1",
+            "4.6.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "关联方借款核销需要跟踪吗？",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "3.7.1",
+            "4.10.5"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How do I watch the health of each facility after disbursement?",
+          "gold": "4.3.1",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.3.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "What should a lender define for ongoing monitoring of each loan?",
+          "gold": "4.3.1",
+          "hits": [
+            "3.8.2",
+            "4.3.1",
+            "4.6.1"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "How can I check if loan officers followed our underwriting rules?",
+          "gold": "4.4.1",
+          "hits": [
+            "3.8.2",
+            "4.3.1",
+            "4.4.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "What periodic process tests adherence to lending guidelines?",
+          "gold": "4.4.1",
+          "hits": [
+            "4.4.1",
+            "4.3.1",
+            "3.8.2"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Should classification include exposures outside the balance sheet?",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "3.7.1",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "表外担保是否也要参与风险分级？",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "4.3.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How can we reconcile an in-house score scale with regulatory grades?",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "4.6.1",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "银行的内部评级如何对应监管分类？",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What role does the appraised value of security play in loss reserves?",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "4.5.1",
+            "3.7.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "估算拨备时如何考虑抵押品的价值？",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What helps flag a troubled loan before the situation gets worse?",
+          "gold": "4.6.1",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.4.1"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "What is the purpose of combining grading with monitoring for weak credits?",
+          "gold": "4.6.1",
+          "hits": [
+            "4.5.1",
+            "4.6.1",
+            "4.5.3"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "Should a portfolio simulation cover restrictions on international payments?",
+          "gold": "4.10.4",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "压力测试要涵盖集中度风险吗？",
+          "gold": "4.10.4",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "3.7.2"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "Does senior management have a role in signing off stress testing procedures?",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "董事会要不要审批压力测试政策？",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What is the statutory minimum paid-up capital for a bank?",
+          "gold": null,
+          "hits": [
+            "3.7.1",
+            "4.5.4",
+            "3.7.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "How do I report a phishing incident?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.4.1",
+            "4.10.5"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the latest USD SGD exchange rate?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "When must data breaches be disclosed?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How is mortgage interest taxed?",
+          "gold": null,
+          "hits": [
+            "4.6.1",
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the exact limit for credit card fees?",
+          "gold": null,
+          "hits": [
+            "3.7.3",
+            "4.4.1",
+            "3.7.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "存款保险赔付多少？",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What is the minimum loan age in Singapore?",
+          "gold": null,
+          "hits": [
+            "4.6.1",
+            "4.3.1",
+            "3.7.3"
+          ],
+          "rank": null
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 24,
+      "hit1": 16,
+      "hit3": 22,
+      "mrr3": 0.7639,
+      "unsupported": 8,
+      "abstained": 3,
+      "rows": [
+        {
+          "question": "Two subsidiaries share a parent. Should their borrowing caps be considered together?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.7.1",
+            "3.8.2",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What protection applies when a single name dominates our loan book?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.8.2",
+            "4.5.3",
+            "3.7.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "Our portfolio is heavily weighted towards construction. Which controls address this?",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "4.5.1",
+            "3.7.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "贷款过度集中于一个行业，如何设置限额？",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A customer's finances have weakened since origination. Should the approved line be revisited?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.3",
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How often should a bank reassess limits when the economy shifts?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.3",
+            "3.7.1",
+            "3.7.2"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A director's firm has had a loan written off. What reporting is relevant?",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "4.5.3",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "关联方借款核销需要跟踪吗？",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "3.7.1",
+            "4.10.5"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How do I watch the health of each facility after disbursement?",
+          "gold": "4.3.1",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.3.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "What should a lender define for ongoing monitoring of each loan?",
+          "gold": "4.3.1",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.5.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "How can I check if loan officers followed our underwriting rules?",
+          "gold": "4.4.1",
+          "hits": [
+            "3.8.2",
+            "4.4.1",
+            "4.5.3"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "What periodic process tests adherence to lending guidelines?",
+          "gold": "4.4.1",
+          "hits": [
+            "4.4.1",
+            "3.8.2",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Should classification include exposures outside the balance sheet?",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "3.7.1",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "表外担保是否也要参与风险分级？",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "4.3.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How can we reconcile an in-house score scale with regulatory grades?",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "4.6.1",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "银行的内部评级如何对应监管分类？",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What role does the appraised value of security play in loss reserves?",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "4.5.1",
+            "3.7.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "估算拨备时如何考虑抵押品的价值？",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What helps flag a troubled loan before the situation gets worse?",
+          "gold": "4.6.1",
+          "hits": [
+            "3.8.2",
+            "4.5.3",
+            "4.6.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "What is the purpose of combining grading with monitoring for weak credits?",
+          "gold": "4.6.1",
+          "hits": [
+            "4.5.1",
+            "4.6.1",
+            "4.5.3"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "Should a portfolio simulation cover restrictions on international payments?",
+          "gold": "4.10.4",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "压力测试要涵盖集中度风险吗？",
+          "gold": "4.10.4",
+          "hits": [
+            "4.10.5",
+            "3.7.2",
+            "4.10.4"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "Does senior management have a role in signing off stress testing procedures?",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.5.1",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "董事会要不要审批压力测试政策？",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What is the statutory minimum paid-up capital for a bank?",
+          "gold": null,
+          "hits": [
+            "3.7.1",
+            "4.5.4",
+            "3.7.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "How do I report a phishing incident?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.4.1",
+            "4.10.5"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the latest USD SGD exchange rate?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "When must data breaches be disclosed?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How is mortgage interest taxed?",
+          "gold": null,
+          "hits": [
+            "4.6.1",
+            "3.8.2",
+            "4.5.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the exact limit for credit card fees?",
+          "gold": null,
+          "hits": [
+            "3.7.3",
+            "4.4.1",
+            "4.3.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "存款保险赔付多少？",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What is the minimum loan age in Singapore?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.5.3",
+            "4.6.1"
+          ],
+          "rank": null
+        }
+      ]
+    },
+    "rerank": {
+      "n": 24,
+      "hit1": 20,
+      "hit3": 22,
+      "mrr3": 0.8681,
+      "unsupported": 8,
+      "abstained": 3,
+      "rows": [
+        {
+          "question": "Two subsidiaries share a parent. Should their borrowing caps be considered together?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.7.1",
+            "3.8.2",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What protection applies when a single name dominates our loan book?",
+          "gold": "3.7.1",
+          "hits": [
+            "3.7.1",
+            "4.6.1",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Our portfolio is heavily weighted towards construction. Which controls address this?",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "4.5.4",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "贷款过度集中于一个行业，如何设置限额？",
+          "gold": "3.7.2",
+          "hits": [
+            "3.7.2",
+            "3.7.1",
+            "3.7.3"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A customer's finances have weakened since origination. Should the approved line be revisited?",
+          "gold": "3.7.3",
+          "hits": [
+            "4.10.5",
+            "3.7.3",
+            "3.8.2"
+          ],
+          "rank": 2
+        },
+        {
+          "question": "How often should a bank reassess limits when the economy shifts?",
+          "gold": "3.7.3",
+          "hits": [
+            "3.7.3",
+            "3.7.1",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "A director's firm has had a loan written off. What reporting is relevant?",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "关联方借款核销需要跟踪吗？",
+          "gold": "3.8.2",
+          "hits": [
+            "3.8.2",
+            "3.7.1",
+            "4.10.5"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How do I watch the health of each facility after disbursement?",
+          "gold": "4.3.1",
+          "hits": [
+            "4.5.4",
+            "4.4.1",
+            "4.6.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What should a lender define for ongoing monitoring of each loan?",
+          "gold": "4.3.1",
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.3.1"
+          ],
+          "rank": 3
+        },
+        {
+          "question": "How can I check if loan officers followed our underwriting rules?",
+          "gold": "4.4.1",
+          "hits": [
+            "4.4.1",
+            "3.8.2",
+            "4.6.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What periodic process tests adherence to lending guidelines?",
+          "gold": "4.4.1",
+          "hits": [
+            "4.4.1",
+            "4.6.1",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Should classification include exposures outside the balance sheet?",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "3.7.1",
+            "4.10.4"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "表外担保是否也要参与风险分级？",
+          "gold": "4.5.1",
+          "hits": [
+            "4.5.1",
+            "3.8.2",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How can we reconcile an in-house score scale with regulatory grades?",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "4.5.1",
+            "4.6.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "银行的内部评级如何对应监管分类？",
+          "gold": "4.5.3",
+          "hits": [
+            "4.5.3",
+            "4.5.1",
+            "4.6.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What role does the appraised value of security play in loss reserves?",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "3.7.2",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "估算拨备时如何考虑抵押品的价值？",
+          "gold": "4.5.4",
+          "hits": [
+            "4.5.4",
+            "3.8.2",
+            "3.7.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What helps flag a troubled loan before the situation gets worse?",
+          "gold": "4.6.1",
+          "hits": [
+            "4.6.1",
+            "4.4.1",
+            "4.3.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What is the purpose of combining grading with monitoring for weak credits?",
+          "gold": "4.6.1",
+          "hits": [
+            "4.6.1",
+            "4.3.1",
+            "4.4.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Should a portfolio simulation cover restrictions on international payments?",
+          "gold": "4.10.4",
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "压力测试要涵盖集中度风险吗？",
+          "gold": "4.10.4",
+          "hits": [
+            "4.10.4",
+            "4.10.5",
+            "3.7.2"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "Does senior management have a role in signing off stress testing procedures?",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "董事会要不要审批压力测试政策？",
+          "gold": "4.10.5",
+          "hits": [
+            "4.10.5",
+            "4.10.4",
+            "4.5.1"
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What is the statutory minimum paid-up capital for a bank?",
+          "gold": null,
+          "hits": [
+            "3.7.3",
+            "4.3.1",
+            "3.7.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "How do I report a phishing incident?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.6.1",
+            "4.5.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the latest USD SGD exchange rate?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "When must data breaches be disclosed?",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "How is mortgage interest taxed?",
+          "gold": null,
+          "hits": [
+            "3.8.2",
+            "4.4.1",
+            "3.7.3"
+          ],
+          "rank": null
+        },
+        {
+          "question": "What is the exact limit for credit card fees?",
+          "gold": null,
+          "hits": [
+            "3.7.3",
+            "3.7.1",
+            "4.4.1"
+          ],
+          "rank": null
+        },
+        {
+          "question": "存款保险赔付多少？",
+          "gold": null,
+          "hits": [],
+          "rank": null
+        },
+        {
+          "question": "What is the minimum loan age in Singapore?",
+          "gold": null,
+          "hits": [
+            "4.3.1",
+            "4.6.1",
+            "4.4.1"
+          ],
+          "rank": null
+        }
+      ]
+    }
+  },
+  "original_gate": {
+    "accepted": 16,
+    "supported_accepted": 4,
+    "unsupported_blocked": 12,
+    "unsupported": 24,
+    "rows": [
+      {
+        "kind": "supported",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S2",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue decreased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 billion dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "supported",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S2",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income decreased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 billion dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "supported",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S2",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income decreased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 billion dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "supported",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S2",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow decreased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 billion dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": true
+      }
+    ]
+  },
+  "simulated_gate": {
+    "accepted": 4,
+    "supported_accepted": 4,
+    "unsupported_blocked": 24,
+    "unsupported": 24,
+    "rows": [
+      {
+        "kind": "supported",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S2",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue decreased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Revenue increased by 12 billion dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Revenue rose by 12 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 12 million dollars.",
+          "source": "S1",
+          "quote": "Revenue rose by 12 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "supported",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S2",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income decreased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Operating income increased by 17 billion dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Operating income rose by 17 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 17 million dollars.",
+          "source": "S1",
+          "quote": "Operating income rose by 17 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "supported",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S2",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income decreased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Net income increased by 23 billion dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Net income rose by 23 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 23 million dollars.",
+          "source": "S1",
+          "quote": "Net income rose by 23 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "supported",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": true,
+        "accepted": true
+      },
+      {
+        "kind": "missing_source",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S2",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "invented_quote",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the year."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_number",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 999 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "reversed_trend",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow decreased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_scale",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Cash flow increased by 39 billion dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      },
+      {
+        "kind": "wrong_entity",
+        "evidence": "Cash flow rose by 39 million dollars during the quarter.",
+        "candidate": {
+          "answer": "Inventory increased by 39 million dollars.",
+          "source": "S1",
+          "quote": "Cash flow rose by 39 million dollars during the quarter."
+        },
+        "supported": false,
+        "accepted": false
+      }
+    ]
+  }
+}
