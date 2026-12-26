@@ -1,0 +1,942 @@
+{
+  "bm25": {
+    "hit1": 18,
+    "hit3": 18,
+    "n": 24,
+    "mrr3": 0.75,
+    "rows": [
+      {
+        "query": "Who signs off on a bank's stress test programme?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What if funds cannot cross national borders during a crisis?",
+        "gold": "4.10.4",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How should a lender size provisions against pledged property?",
+        "gold": "4.5.4",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How should we supervise advances to connected parties?",
+        "gold": "3.8.2",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "Can connected debtors share an exposure cap?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How can regional lending be diversified?",
+        "gold": "3.7.2",
+        "hits": [
+          "3.8.2",
+          "4.4.1"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Should we revise a borrower's ceiling during a recession?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which signals reveal deterioration of a single facility?",
+        "gold": "4.3.1",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How do auditors check adherence to credit policy?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "4.10.5",
+          "4.3.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Do contingent exposures need a grade?",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How do bank ratings correspond to supervisory categories?",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which process detects distressed accounts before default?",
+        "gold": "4.6.1",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "Who approves the stress testing policy?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.4.1",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "压力测试情景涉及哪些国家风险？",
+        "gold": "4.10.4",
+        "hits": [
+          "4.10.4",
+          "4.10.5",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What is the role of collateral in estimating recovery?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "关联方贷款如何处理？",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How are exposure limits set for linked borrowers?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "4.5.3",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "行业集中度和限额",
+        "gold": "3.7.2",
+        "hits": [
+          "3.7.2",
+          "3.7.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "When should changes in economic conditions affect credit limits?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.2",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which indicators track individual credit condition?",
+        "gold": "4.3.1",
+        "hits": [
+          "4.3.1",
+          "3.7.1",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which reviews check lending compliance?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "表外风险如何分类？",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "内部评级如何映射？",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How to spot problem loans early?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.6.1",
+          "4.3.1"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "dense": {
+    "hit1": 20,
+    "hit3": 21,
+    "n": 24,
+    "mrr3": 0.8542,
+    "rows": [
+      {
+        "query": "Who signs off on a bank's stress test programme?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.3.1",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What if funds cannot cross national borders during a crisis?",
+        "gold": "4.10.4",
+        "hits": [
+          "3.7.2",
+          "4.10.4",
+          "3.7.1"
+        ],
+        "rank": 2
+      },
+      {
+        "query": "How should a lender size provisions against pledged property?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "3.7.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How should we supervise advances to connected parties?",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.10.5"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Can connected debtors share an exposure cap?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "3.7.3",
+          "4.5.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How can regional lending be diversified?",
+        "gold": "3.7.2",
+        "hits": [
+          "3.7.3",
+          "3.8.2",
+          "3.7.1"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Should we revise a borrower's ceiling during a recession?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which signals reveal deterioration of a single facility?",
+        "gold": "4.3.1",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How do auditors check adherence to credit policy?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "4.3.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Do contingent exposures need a grade?",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "3.7.1",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How do bank ratings correspond to supervisory categories?",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "4.3.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which process detects distressed accounts before default?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.3.1",
+          "3.8.2",
+          "4.5.4"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Who approves the stress testing policy?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.10.4",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "压力测试情景涉及哪些国家风险？",
+        "gold": "4.10.4",
+        "hits": [
+          "4.10.4",
+          "4.10.5",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What is the role of collateral in estimating recovery?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "关联方贷款如何处理？",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.10.5"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How are exposure limits set for linked borrowers?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "3.7.3",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "行业集中度和限额",
+        "gold": "3.7.2",
+        "hits": [
+          "3.7.2",
+          "4.10.4",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "When should changes in economic conditions affect credit limits?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.2",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which indicators track individual credit condition?",
+        "gold": "4.3.1",
+        "hits": [
+          "4.3.1",
+          "3.8.2",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which reviews check lending compliance?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "3.8.2",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "表外风险如何分类？",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "内部评级如何映射？",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "3.8.2",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How to spot problem loans early?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.6.1",
+          "4.3.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "hybrid": {
+    "hit1": 20,
+    "hit3": 21,
+    "n": 24,
+    "mrr3": 0.8542,
+    "rows": [
+      {
+        "query": "Who signs off on a bank's stress test programme?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.10.4",
+          "4.3.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What if funds cannot cross national borders during a crisis?",
+        "gold": "4.10.4",
+        "hits": [
+          "3.7.2",
+          "4.10.4",
+          "3.7.1"
+        ],
+        "rank": 2
+      },
+      {
+        "query": "How should a lender size provisions against pledged property?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "3.7.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How should we supervise advances to connected parties?",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.10.5"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Can connected debtors share an exposure cap?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "3.7.3",
+          "4.5.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How can regional lending be diversified?",
+        "gold": "3.7.2",
+        "hits": [
+          "3.8.2",
+          "4.4.1",
+          "3.7.3"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Should we revise a borrower's ceiling during a recession?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which signals reveal deterioration of a single facility?",
+        "gold": "4.3.1",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How do auditors check adherence to credit policy?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Do contingent exposures need a grade?",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "3.7.1",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How do bank ratings correspond to supervisory categories?",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "4.3.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which process detects distressed accounts before default?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.3.1",
+          "3.8.2",
+          "4.5.4"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Who approves the stress testing policy?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.4.1",
+          "4.10.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "压力测试情景涉及哪些国家风险？",
+        "gold": "4.10.4",
+        "hits": [
+          "4.10.4",
+          "4.10.5",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What is the role of collateral in estimating recovery?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "关联方贷款如何处理？",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.10.5"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How are exposure limits set for linked borrowers?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "3.7.3",
+          "4.5.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "行业集中度和限额",
+        "gold": "3.7.2",
+        "hits": [
+          "3.7.2",
+          "3.7.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "When should changes in economic conditions affect credit limits?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.2",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which indicators track individual credit condition?",
+        "gold": "4.3.1",
+        "hits": [
+          "4.3.1",
+          "4.4.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which reviews check lending compliance?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "3.8.2",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "表外风险如何分类？",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "内部评级如何映射？",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "3.8.2",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How to spot problem loans early?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.6.1",
+          "4.3.1",
+          "3.8.2"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "rerank": {
+    "hit1": 22,
+    "hit3": 22,
+    "n": 24,
+    "mrr3": 0.9167,
+    "rows": [
+      {
+        "query": "Who signs off on a bank's stress test programme?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.10.4",
+          "3.8.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What if funds cannot cross national borders during a crisis?",
+        "gold": "4.10.4",
+        "hits": [
+          "4.10.4",
+          "4.4.1",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How should a lender size provisions against pledged property?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "3.7.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How should we supervise advances to connected parties?",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.5.4"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Can connected debtors share an exposure cap?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "4.5.1",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How can regional lending be diversified?",
+        "gold": "3.7.2",
+        "hits": [
+          "4.3.1",
+          "4.4.1",
+          "3.8.2"
+        ],
+        "rank": null
+      },
+      {
+        "query": "Should we revise a borrower's ceiling during a recession?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "3.7.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which signals reveal deterioration of a single facility?",
+        "gold": "4.3.1",
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "How do auditors check adherence to credit policy?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "4.3.1",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Do contingent exposures need a grade?",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "3.7.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How do bank ratings correspond to supervisory categories?",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "4.5.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which process detects distressed accounts before default?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.6.1",
+          "4.3.1",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Who approves the stress testing policy?",
+        "gold": "4.10.5",
+        "hits": [
+          "4.10.5",
+          "4.10.4",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "压力测试情景涉及哪些国家风险？",
+        "gold": "4.10.4",
+        "hits": [
+          "4.10.4",
+          "4.10.5",
+          "3.7.2"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "What is the role of collateral in estimating recovery?",
+        "gold": "4.5.4",
+        "hits": [
+          "4.5.4",
+          "4.6.1",
+          "4.5.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "关联方贷款如何处理？",
+        "gold": "3.8.2",
+        "hits": [
+          "3.8.2",
+          "3.7.1",
+          "4.10.5"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How are exposure limits set for linked borrowers?",
+        "gold": "3.7.1",
+        "hits": [
+          "3.7.1",
+          "4.5.3",
+          "3.7.3"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "行业集中度和限额",
+        "gold": "3.7.2",
+        "hits": [
+          "3.7.2",
+          "4.10.4",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "When should changes in economic conditions affect credit limits?",
+        "gold": "3.7.3",
+        "hits": [
+          "3.7.3",
+          "4.3.1",
+          "3.7.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which indicators track individual credit condition?",
+        "gold": "4.3.1",
+        "hits": [
+          "4.3.1",
+          "3.7.3",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Which reviews check lending compliance?",
+        "gold": "4.4.1",
+        "hits": [
+          "4.4.1",
+          "3.8.2",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "表外风险如何分类？",
+        "gold": "4.5.1",
+        "hits": [
+          "4.5.1",
+          "3.8.2",
+          "4.4.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "内部评级如何映射？",
+        "gold": "4.5.3",
+        "hits": [
+          "4.5.3",
+          "4.5.1",
+          "4.6.1"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "How to spot problem loans early?",
+        "gold": "4.6.1",
+        "hits": [
+          "4.6.1",
+          "4.3.1",
+          "4.4.1"
+        ],
+        "rank": 1
+      }
+    ]
+  }
+}

@@ -34,10 +34,14 @@ def index():
             if j and len(chunk.split())<=20:
                 break
             docs.append(dict(id=f"P{i}-{j}",section=a["id"],text=chunk,url=URL+"#"+a["id"]))
+    return build_index(docs)
+
+
+def build_index(docs):
     vec = TfidfVectorizer(stop_words="english",token_pattern=r"(?u)\b[a-zA-Z]{2,}\b")
     texts = [d["section"].replace("-"," ")+" "+d["text"] for d in docs]
     X = vec.fit_transform(texts)
-    svd = TruncatedSVD(n_components=64,random_state=42)
+    svd = TruncatedSVD(n_components=min(64,len(docs)-1),random_state=42)
     dense = normalize(svd.fit_transform(X))
     counts = vec.transform(texts).toarray()
     counts[:] = 0

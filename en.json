@@ -106,5 +106,14 @@
   "AI 解读 · ": "AI answer · ",
   "原文摘录：": "Source excerpt: ",
   " · 请核对语义及单位。": " · Verify meaning and units.",
-  "打开对应章节 ↗": "View source section ↗"
+  "打开对应章节 ↗": "View source section ↗",
+  "MAS 信用风险": "MAS credit risk",
+  "信用风险指引检索": "Credit risk guidelines",
+  "12 条人工摘要，仅供研究。请按条款号核对原文和适用版本。": "12 manually summarized clauses for research. Verify the clause and applicable edition in the source PDF.",
+  "关键词或条款号": "Keywords or clause number",
+  "压力测试由谁批准？": "Who approves the stress testing policy?",
+  "查找条款": "Find clauses",
+  "抵押品与拨备": "Collateral and provisioning",
+  "行业集中度": "Industry concentration",
+  "未匹配到条款，请尝试英文关键词。": "No matching clause. Try another keyword."
 }

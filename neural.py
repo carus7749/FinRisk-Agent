@@ -56,13 +56,18 @@ def retrieve(question,mode):
         return search(question)
     if re.search(r"苹果|谷歌|腾讯|英伟达|apple|amazon|google|nvidia|20(?:2[6-9]|[3-9]\d)",question,re.I):
         return []
-    docs,vec,_,_,bm = index()
+
     q = re.sub(r"microsoft|msft|fy\d+"," ",question,flags=re.I)
     for term,english in TERMS.items():
         q = q.replace(term," "+english+" ")
     q = re.sub(r"[^a-zA-Z0-9 ]"," ",q).strip()
+    return rank_docs(q,mode,index(),vectors)
+
+
+def rank_docs(q,mode,corpus,embed,semantic_floor=None):
+    docs,vec,_,_,bm = corpus
     cols = vec.transform([q]).indices
-    if not len(cols):
+    if not q or (not len(cols) and (mode=="bm25" or semantic_floor is None)):
         return []
     def top(scores):
         return np.argsort(-scores,kind="stable")[:30]
@@ -71,7 +76,10 @@ def retrieve(question,mode):
         ids = top(lex)
         ids = ids[lex[ids]>0]
     if mode!="bm25":
-        dense = top(vectors() @ predict("encoder",[q])[0])
+        scores = embed() @ predict("encoder",[q])[0]
+        if not len(cols) and scores.max() < semantic_floor:
+            return []
+        dense = top(scores)
         if mode=="dense":
             ids = dense
         else:

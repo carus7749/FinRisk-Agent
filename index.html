@@ -17,7 +17,17 @@ nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}nav button{border:0;b
 #fill{background:#18705f;height:100%}
 @media(max-width:800px){#dash .grid{grid-template-columns:1fr}#dash section{padding:16px}#dash strong{font-size:24px}}
 </style>
-<main><nav><button id="homeTab" class="active">单笔分析</button><button id="dashTab">模型评估 Dashboard</button><button id="filingTab">财报问答</button></nav><div id="filing" hidden>
+<main><nav><button id="homeTab" class="active">单笔分析</button><button id="dashTab">模型评估 Dashboard</button><button id="filingTab">财报问答</button><button id="masTab">MAS 信用风险</button></nav>
+<div id="mas" hidden>
+<h1>信用风险指引检索</h1>
+<section>
+<h2>MAS · Guidelines on Risk Management Practices — Credit Risk</h2>
+<p>12 条人工摘要，仅供研究。请按条款号核对原文和适用版本。</p>
+<form id="policyForm"><label>检索策略<select id="pm"><option value="bm25">BM25</option><option value="hybrid">BM25 + MiniLM</option><option value="dense">MiniLM</option><option value="rerank">Hybrid + Cross-Encoder</option></select></label>
+<label class="grow">关键词或条款号<input id="pq" required maxlength="200" value="压力测试由谁批准？"></label>
+<button class="go">查找条款</button></form>
+<div id="suggest"><button>抵押品与拨备</button> <button>行业集中度</button> <button>4.5.1</button></div>
+</section><div id="notes" aria-live="polite"></div></div><div id="filing" hidden>
 <h1>财报问答</h1>
 <section>
 <form id="findForm"><label class="grow">Microsoft · 2025 财年年报　/　中英文科目检索<input maxlength="200" id="query" value="微软 2025 年营收和净利润是多少？" required></label><button class="go">查询原文 →</button></form>
@@ -141,6 +151,7 @@ $('approve').onclick=()=>decide('approve');$('reject').onclick=()=>decide('rejec
 fetch('/config').then(r=>r.json()).then(d=>{online=d.online;$('generate').disabled=!online;if(!online)$('ragInfo').textContent='本地检索可用 · 设置 GROQ_API_KEY 并重启后可开启中文解读';run()})
 const dataset=/*DATA*/{"bins": [[6463, 90], [112, 19], [68, 23], [47, 16], [39, 19], [35, 21], [22, 9], [19, 13], [9, 6], [5, 4]], "budgets": [[70, 43], [140, 79], [205, 104], [275, 118], [345, 133], [410, 139], [480, 148], [550, 153], [615, 162], [685, 171], [754, 173], [820, 175], [890, 179], [955, 181], [1025, 184], [1095, 187], [1160, 189], [1230, 191], [1299, 192], [1365, 195], [1435, 197], [1504, 201], [1570, 203], [1640, 205], [1705, 209], [1775, 210], [1845, 211], [1910, 211], [1980, 212], [2049, 214], [2115, 215], [2185, 215], [2254, 216], [2320, 216], [2390, 216], [2459, 216], [2525, 216], [2594, 216], [2660, 216], [2730, 216], [2799, 216], [2865, 216], [2935, 216], [3004, 216], [3070, 216], [3139, 216], [3209, 216], [3275, 217], [3344, 218], [3410, 218], [3480, 218], [3549, 218], [3615, 218], [3685, 218], [3754, 218], [3820, 218], [3889, 218], [3959, 218], [4025, 218], [4094, 218], [4164, 218], [4230, 218], [4299, 218], [4365, 218], [4434, 218], [4504, 218], [4570, 218], [4639, 218], [4709, 218], [4775, 218], [4844, 218], [4914, 218], [4979, 218], [5049, 218], [5115, 218], [5184, 219], [5254, 219], [5320, 220], [5389, 220], [5459, 220], [5525, 220], [5594, 220], [5664, 220], [5729, 220], [5799, 220], [5869, 220], [5934, 220], [6004, 220], [6070, 220], [6139, 220], [6209, 220], [6274, 220], [6344, 220], [6414, 220], [6479, 220], [6549, 220], [6619, 220], [6684, 220], [6754, 220], [6819, 220]], "models": {"logistic": {"auc": 0.9335757507879123, "ap": 0.43019131782770337, "ks": 0.7595242033680244}, "lightgbm": {"auc": 0.9377523120445617, "ap": 0.4494261743023106, "ks": 0.7498189629425414}}}/*ENDDATA*/
 function switchTab(dash){
+ $('mas').hidden=true;$('masTab').classList.remove('active')
  $('filing').hidden=true;$('filingTab').classList.remove('active')
  $('dash').hidden=!dash;$('workbench').hidden=dash
  $('homeTab').classList.toggle('active',!dash);$('dashTab').classList.toggle('active',dash)
@@ -204,6 +215,32 @@ $('filingTab').onclick=()=>{
  switchTab(false);$('homeTab').classList.remove('active');$('filingTab').classList.add('active')
  $('workbench').hidden=true;$('filing').hidden=false;findFacts()
 }
+let revision=0
+async function policySearch(){
+ const id=++revision, area=$('notes')
+ area.textContent='…'
+ try{
+ const r=await post('/policy',{question:$('pq').value,mode:$('pm').value})
+ if(id!==revision)return
+ area.replaceChildren()
+ if(!r.evidence.length)area.textContent='未匹配到条款，请尝试英文关键词。'
+ for(const d of r.evidence){
+ const card=add('notes','section','');card.style.marginTop='14px'
+ const title=document.createElement('h2');title.textContent='§ '+d.section
+ const note=document.createElement('p');note.textContent=d.text
+ const a=document.createElement('a');a.href=d.url;a.target='_blank';a.rel='noopener';a.textContent='MAS PDF ↗'
+ card.append(title,note,a)
+ }
+ }catch(e){if(id===revision)area.textContent=e.message}
+}
+$('masTab').onclick=()=>{
+ switchTab(false);$('homeTab').classList.remove('active');$('workbench').hidden=true
+ $('masTab').classList.add('active');$('mas').hidden=false;policySearch()
+}
+$('policyForm').onsubmit=e=>{e.preventDefault();policySearch()}
+$('pq').oninput=()=>{revision++;$('notes').replaceChildren()}
+$('pm').onchange=policySearch
+$('suggest').onclick=e=>{if(e.target.tagName==='BUTTON'){$('pq').value=e.target.textContent;policySearch()}}
 $('rq').oninput=()=>$('passages').replaceChildren()
 $('researchForm').onsubmit=async e=>{
  e.preventDefault()

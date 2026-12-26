@@ -143,3 +143,16 @@ def benchmark():
     import json
     data = json.loads(Path("retrieval_metrics.json").read_text())
     return {k:{field:value for field,value in v.items() if field!="rows"} for k,v in data.items()}
+
+
+class PolicyQuery(FilingQuery):
+    mode: Literal["bm25","dense","hybrid","rerank"] = "bm25"
+
+
+@app.post("/policy")
+def policy_notes(query: PolicyQuery):
+    from policy import lookup
+    try:
+        return {"type":"research_notes", "evidence":lookup(query.question,query.mode)}
+    except FileNotFoundError:
+        raise HTTPException(409,"Run python setup_neural.py or select BM25.")

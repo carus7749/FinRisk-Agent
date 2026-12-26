@@ -12,6 +12,21 @@ A local financial review workbench built with FastAPI, LangGraph, LightGBM and S
 | --- | --- | --- |
 | ![SHAP contributions](docs/scoring.png) | ![Review budget and recall](docs/dashboard.png) | ![Microsoft FY2025 statement sources](docs/filings.png) |
 
+## MAS credit risk search
+
+Open **MAS credit risk** and try `4.5.1`, `行业集中度` or `Who approves the stress testing policy?`. The [search screen](docs/policy.png) and POST /policy use 12 manually paraphrased notes from [MAS Guidelines on Risk Management Practices — Credit Risk](https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/credit-risk.pdf). Verify the clause and edition in the PDF. The source site may return a maintenance page. Notes are offline research aids, never applied to scoring or approval. They do not cover the full document or establish current compliance.
+
+BM25 runs without downloads. After neural setup, compare the same query with MiniLM, reciprocal rank fusion and cross-encoder reranking of the top ten. Try *How should a lender size provisions against pledged property?* BM25 finds no matching terms. The policy index allows semantic retrieval without lexical overlap when maximum cosine similarity reaches 0.30. This development threshold was selected after inspecting the examples and six negative probes. It cannot guarantee relevance. Chinese input uses a limited glossary.
+
+| Strategy | Hit@1 | Hit@3 | MRR@3 |
+|---|---:|---:|---:|
+| BM25 | 18/24 | 18/24 | 0.7500 |
+| MiniLM | 20/24 | 21/24 | 0.8542 |
+| Hybrid | 20/24 | 21/24 | 0.8542 |
+| Hybrid + cross-encoder | 22/24 | 22/24 | 0.9167 |
+
+Run `python eval_policy.py` after neural setup. [Per-query results](policy_metrics.json) include misses. Two hand-written prompts target each clause, including paraphrases added after the first 12 direct queries saturated all methods. Each has one reference clause. These are development retrieval metrics, with no held-out estimate or generated-answer evaluation.
+
 ## Workflow
 
 ```mermaid
